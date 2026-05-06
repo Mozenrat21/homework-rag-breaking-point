@@ -1,0 +1,12 @@
+datasets>=2.18
+tqdm
+numpy
+pandas
+matplotlib
+psutil
+openai
+tiktoken
+faiss-cpu
+rank-bm25
+python-dotenv
+tabulate
